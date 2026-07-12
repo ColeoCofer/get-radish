@@ -1,11 +1,11 @@
-# radish-legal
+# get-radish
 
 Public website for the **Radish** iOS app — marketing landing page **and** the app's legal pages
 (privacy policy + support), served via GitHub Pages.
 
-- **Live:** https://coleocofer.github.io/radish-legal/
-- **Privacy:** https://coleocofer.github.io/radish-legal/privacy.html
-- **Support:** https://coleocofer.github.io/radish-legal/support.html
+- **Live:** https://coleocofer.github.io/get-radish/
+- **Privacy:** https://coleocofer.github.io/get-radish/privacy.html
+- **Support:** https://coleocofer.github.io/get-radish/support.html
 
 This repo is intentionally **public** (the app's own source repo is private) and contains only the
 marketing site + hosted legal text — no app code.
