@@ -151,11 +151,15 @@ p { margin: 0; }
 
 /* hero phone cluster */
 .hero-visual { position: relative; display: flex; justify-content: center; }
-.hero-visual .device { transform: rotate(-3deg); }
+.hero-visual .device {
+  transform: rotate(-3deg);
+  will-change: transform;        /* raster axis-aligned, then rotate: keeps the screenshot crisp */
+  backface-visibility: hidden;
+}
 
 /* ---------- device frame ---------- */
 .device {
-  --w: 270px;
+  --w: 240px;
   width: var(--w);
   aspect-ratio: 1320 / 2868;
   background: #111114;
@@ -171,19 +175,19 @@ p { margin: 0; }
 }
 .device img { width: 100%; height: 100%; object-fit: cover; border-radius: 38px; }
 .device.sm { --w: 230px; }
-.device.xs { --w: 190px; }
+.device.xs { --w: 180px; }
 .device.lg { --w: 300px; }
 
 /* ---------- generic section ---------- */
-.section { padding: 88px 0; }
+.section { padding: 72px 0; }
 .section.tint { background: var(--cream-2); }
-.section-head { text-align: center; max-width: 720px; margin: 0 auto 18px; }
+.section-head { text-align: center; max-width: 720px; margin: 0 auto 46px; }
 .section-head h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); }
 .section-head p { color: var(--ink-soft); font-size: 1.1rem; margin-top: 14px; }
 
 /* feature rows (text + phone) */
 .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-.feature + .feature { margin-top: 96px; }
+.feature + .feature { margin-top: 72px; }
 .feature.rev .feature-copy { order: 2; }
 .feature.rev .feature-media { order: 1; }
 .feature-media { display: flex; justify-content: center; }
@@ -223,13 +227,6 @@ p { margin: 0; }
 .duo .panel { display: flex; flex-direction: column; }
 .panel-shot { display: flex; justify-content: center; margin-top: auto; padding-top: 30px; }
 .panel-watch { width: 210px; margin: auto auto 0; padding-top: 26px; }
-.say-list { display: flex; flex-direction: column; gap: 10px; margin-top: auto; padding-top: 26px; }
-.say {
-  align-self: flex-start;
-  background: var(--pink-soft); border: 1px solid rgba(204,59,97,0.14);
-  color: var(--raspberry-dk); font-size: 0.96rem;
-  padding: 9px 16px; border-radius: 999px;
-}
 
 /* ---------- pricing ---------- */
 .price-card { max-width: 560px; margin: 0 auto; background: var(--card); border: 1px solid var(--hairline); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 46px; text-align: center; position: relative; overflow: hidden; }
