@@ -104,7 +104,6 @@ p { margin: 0; }
 .appstore span { display: flex; flex-direction: column; }
 .appstore .a-top { font-size: 0.66rem; opacity: 0.82; line-height: 1.2; }
 .appstore .a-big { font-family: var(--font-display); font-weight: 500; font-size: 1.25rem; line-height: 1.1; }
-.appstore.is-soon { opacity: 0.96; }
 
 /* ---------- nav ---------- */
 .nav {
