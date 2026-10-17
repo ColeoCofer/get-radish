@@ -18,7 +18,7 @@ privacy.html    Privacy policy   (source of truth: Macroni app repo docs/privacy
 support.html    Support / FAQ
 css/styles.css  Styles (brand palette from the app icon)
 assets/         Logo, app icon, and images:
-  screenshots/  Raw iPhone + Watch captures shown inside the CSS device frames
+  screenshots/  The raw iPhone capture in the hero's CSS device frame
   duo/          Framed iPhone Duo shots (open + closed), from Macroni marketing/screenshots/framed-duo
   gallery/      The nine App Store images (Macroni marketing/screenshots/framed/Ai Updated/Correct)
   brand/        Food-photo header background + the social share image (og.jpg)
